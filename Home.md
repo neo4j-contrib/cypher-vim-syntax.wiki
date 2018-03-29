@@ -1,6 +1,6 @@
 Hello -- thanks for this plugin; much appreciated.
 
-How are the syntax colors set (through vim, itself, or perhaps the tcomment p;ugin, that I also have installed)?
+How are the syntax colors set (through vim, itself, or perhaps the tcomment plugin, which I have also installed)?
 
 A technical comment: the syntax highlighting does not appear to work for "numbered" files, e.g:
  
