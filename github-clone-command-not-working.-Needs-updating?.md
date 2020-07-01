@@ -1,0 +1,1 @@
+The installation instructions do not work, as the git clone command is timing out. Is that command still correct?
